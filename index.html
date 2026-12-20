@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cascade Sort</title>
+  </head>
+  <body>
+    <script type="module">
+      import { SORT, cascadeSort } from './src/CascadeSort.js';
+      import TESTDATA from './data/cs_tests.json' with { type: 'text' };
+
+      // TEST DATA
+      import UNSORTED from './data/cs_data.json' with { type: 'json' };
+      console.log('\nUNSORTED dataset');
+      console.table(UNSORTED);
+
+      // TEST CASES
+      const TESTCASES = JSON.parse(TESTDATA, (key, value) =>
+        ['alpha', 'beta', 'gamma', 'delta'].includes(key) ? SORT[value] : value,
+      );
+      Object.entries(TESTCASES).forEach(([desc, args]) => {
+        console.log(`\n${desc}`);
+        const unsorted = structuredClone(UNSORTED);
+        console.table(cascadeSort(...args)(unsorted));
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "Default sort columns and order - Unchanged": [],
+  "Sort third column only (ASC)": [{ "gamma": "ASCENDING" }],
+  "Sort third column only (DESC)": [{ "gamma": "DESCENDING" }],
+  "Sort second column only (ASC)": [{ "beta": "ASCENDING" }],
+  "Sort first column only (ASC)": [{ "alpha": "ASCENDING" }],
+  "Sort first two columns (ASC, ASC)": [
+    { "alpha": "ASCENDING" },
+    { "beta": "ASCENDING" }
+  ],
+  "Sort first two columns (ASC, DESC)": [
+    { "alpha": "ASCENDING" },
+    { "beta": "DESCENDING" }
+  ],
+  "Sort first three columns (ASC, DESC, DESC)": [
+    { "alpha": "ASCENDING" },
+    { "beta": "DESCENDING" },
+    { "gamma": "DESCENDING" }
+  ]
+}

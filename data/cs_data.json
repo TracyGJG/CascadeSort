@@ -1,0 +1,10 @@
+[
+  { "alpha": "a", "beta": "b", "gamma": 2, "delta": 1 },
+  { "alpha": "b", "beta": "c", "gamma": 7, "delta": 2 },
+  { "alpha": "b", "beta": "b", "gamma": 5, "delta": 3 },
+  { "alpha": "b", "beta": "a", "gamma": 4, "delta": 4 },
+  { "alpha": "c", "beta": "c", "gamma": 8, "delta": 5 },
+  { "alpha": "b", "beta": "b", "gamma": 6, "delta": 6 },
+  { "alpha": "a", "beta": "a", "gamma": 1, "delta": 7 },
+  { "alpha": "a", "beta": "c", "gamma": 3, "delta": 8 }
+]

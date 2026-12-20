@@ -1,0 +1,29 @@
+{
+  "name": "@tgjgilmore/cascade-sort",
+  "version": "1.0.0",
+  "description": "Utility module supporting multi-property sorting.",
+  "main": "index.js",
+  "type": "module",
+  "files": [
+    "src/CascadeSort.js"
+  ],
+  "scripts": {
+    "pub": "npm publish --access public",
+    "log": "npm login --scope=@tgjgilmore"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TracyGJG/CascadeSort.git"
+  },
+  "keywords": [
+    "JS",
+    "Sort",
+    "Multi-level"
+  ],
+  "author": "TGJ Gilmore <tracyg.gilmore+npm@gmail.com>",
+  "license": "CC0-1.0",
+  "bugs": {
+    "url": "https://github.com/TracyGJG/CascadeSort/issues"
+  },
+  "homepage": "https://github.com/TracyGJG/CascadeSort#readme"
+}
