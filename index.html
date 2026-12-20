@@ -21,8 +21,8 @@
       );
       Object.entries(TESTCASES).forEach(([desc, args]) => {
         console.log(`\n${desc}`);
-        const unsorted = structuredClone(UNSORTED);
-        console.table(cascadeSort(...args)(unsorted));
+        const sorted = cascadeSort(...args)(structuredClone(UNSORTED));
+        console.table(sorted);
       });
     </script>
   </body>
