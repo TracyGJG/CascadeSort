@@ -1,6 +1,6 @@
 {
   "name": "@tgjgilmore/cascade-sort",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Utility module supporting multi-property sorting.",
   "main": "index.js",
   "type": "module",

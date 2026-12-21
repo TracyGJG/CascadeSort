@@ -3,12 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="favicon.png" type="image/png" />
     <title>Cascade Sort</title>
   </head>
   <body>
     <script type="module">
-      import { SORT, cascadeSort } from './src/CascadeSort.js';
+      import {
+        SORT,
+        cascadeSortV1 as cascadeSort,
+        cascadeSortV2,
+      } from './src/CascadeSort.js';
       import TESTDATA from './data/cs_tests.json' with { type: 'text' };
+      import TESTCASES_V2 from './data/cs_tests_v2.json' with { type: 'json' };
 
       // TEST DATA
       import UNSORTED from './data/cs_data.json' with { type: 'json' };
@@ -23,6 +29,18 @@
         console.log(`\n${desc}`);
         const sorted = cascadeSort(...args)(structuredClone(UNSORTED));
         console.table(sorted);
+      });
+
+      // TEST DATA V2
+      import UNSORTED_V2 from './data/cs_data_v2.json' with { type: 'json' };
+      console.log('\nUNSORTED_V2 dataset');
+      console.table(UNSORTED_V2);
+
+      // TEST CASES V2
+      Object.entries(TESTCASES_V2).forEach(([desc, args]) => {
+        console.log(`\n${desc}`);
+        const sorted = cascadeSortV2(...args)(structuredClone(UNSORTED_V2));
+        console.table(sorted.map((_) => JSON.stringify(_)));
       });
     </script>
   </body>

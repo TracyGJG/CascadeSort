@@ -1,0 +1,15 @@
+{
+  "Default sort columns and order - Unchanged": [],
+  "Sort first column only (ASC)": [[["alpha"], "ASCENDING"]],
+  "Sort first column only (DESC)": [[["alpha"], "DESCENDING"]],
+  "Sort second column only (ASC) concatenated": [[["beta.name"], "ASCENDING"]],
+  "Sort second column only (ASC) deconcatenated": [
+    [["beta", "name"], "ASCENDING"]
+  ],
+  "Sort third column only (DESC) concatenated": [[["gamma[0]"], -1]],
+  "Sort third column only (ASC) deconcatenated": [[["gamma", 0], 1]],
+  "Sort second column (ASC) and third (DESC)": [
+    [["beta", "name"], "ASCENDING"],
+    [["gamma", 0], "DESCENDING"]
+  ]
+}
